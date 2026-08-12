@@ -88,15 +88,17 @@ Galaxy-MAE/
 │   ├── probe_results.md                # Quantitative probing results and discussion
 │   └── metrics.md                      # Quantitative SSIM/PSNR reconstruction numbers
 ├── notebooks/
-│   ├── 01_data_exploration_and_training.ipynb  # Cleaned dataset exploration & MAE theory
-│   ├── 02_reconstructions_and_metrics.ipynb    # Inverting patch standardisation & metric math
-│   └── 03_linear_probe.ipynb                   # 48k galaxy extraction pipeline & MLP design
+│   ├── Origin_data_exploration_and_training.ipynb  # Full experimental dataset exploration, debugging, and MAE pre-training
+│   ├── Origin_reconstructions_and_metrics.ipynb    # Full experimental reconstructions, patch denormalisation, and SSIM/PSNR metrics
+│   └── Origin_linear_probe.ipynb                   # Full experimental representation extraction and downstream linear/MLP probing on 48,000 galaxies
 ├── scripts/
 │   ├── train_astropt_mae.py            # Pre-training script & AstroPT launching entry point
 │   └── extract_embeddings_and_probe.py  # Fully automated 48k probe pipeline
 └── docs/
     └── design_notes.md                 # Deep technical design discussions & future work
 ```
+
+> **Note on Experimental Notebooks:** The full experimental notebooks containing the complete history of the project—including raw data streaming, model training logs, diagnostic tests, reconstruction visualisations, embedding extractions, and linear/MLP morphology probing—are available in the `notebooks/` folder. These notebooks preserve all code, comments, print outputs, and visualisations from the original research record.
 
 ---
 
